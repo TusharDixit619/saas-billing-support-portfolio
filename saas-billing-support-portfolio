@@ -35,13 +35,26 @@ This portfolio demonstrates my approach to investigating billing issues, communi
 
 ## Portfolio Projects
 
-The following projects use fictional customer and transaction data to demonstrate practical billing support workflows.
+The following projects demonstrate practical SaaS billing support workflows, customer communication and case investigation skills. All sample customer records and scenarios are fictional.
 
-1. **Billing Case Studies** – realistic examples of payment failures, invoice discrepancies, unexpected charges and billing queries.
-2. **Billing Investigation Tracker** – a sample tracker for recording billing cases, investigation steps, ownership and resolution status.
-3. **Customer Communication Templates** – professional responses for failed payments, invoice queries, refunds and billing explanations.
-4. **Subscription Support Scenarios** – examples covering upgrades, downgrades, renewals and cancellations.
-5. **Billing Resolution Workflow** – a structured approach to investigating, resolving and escalating billing concerns.
+### 1. Billing Case Studies
+
+- [Failed Payment Investigation & Resolution](case-study-failed-payment-resolution.md)
+- [Invoice Discrepancy Investigation](case-study-invoice-discrepancy.md)
+- [VAT, Sales Tax & Billing Threshold Queries](case-study-tax-and-billing-thresholds.md)
+- [Subscription Changes & Billing Adjustments](case-study-subscription-changes.md)
+
+### 2. Practical Billing Tools
+
+- [SaaS Billing Investigation Tracker](sample_saas_billing_investigation_tracker.xlsx)
+
+### 3. Customer Communication
+
+- [Billing Customer Communication Templates](billing-customer-communication-templates.md)
+
+### 4. Support Process & Documentation
+
+- [SaaS Billing Support Resolution Workflow](billing-support-resolution-workflow.md)
 
 ## Tools & Platforms
 
