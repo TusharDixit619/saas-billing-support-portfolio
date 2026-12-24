@@ -36,6 +36,7 @@ This portfolio demonstrates my approach to investigating billing issues, communi
 ## Portfolio Projects
 
 The following projects demonstrate practical SaaS billing support workflows, customer communication and case investigation skills. All sample customer records and scenarios are fictional.
+- [Sample SaaS Billing Support Dashboard](Saas_billing_support_dashboard_final.xlsx) – Excel dashboard featuring billing KPIs, case status, issue categories, priorities, and resolution metrics.
 
 ### 1. Billing Case Studies
 
